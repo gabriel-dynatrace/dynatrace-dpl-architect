@@ -678,3 +678,7 @@ fieldsAdd content = replacePattern(content, "LD:pii >> '@'", "REDACTED")
 | OpenPipeline Processing Examples | [docs.dynatrace.com](https://docs.dynatrace.com/docs/platform/openpipeline/use-cases/processing-examples) |
 | PII Masking Blog Post | [dynatrace.com/news](https://www.dynatrace.com/news/blog/how-to-mask-pii-like-email-addresses-appearing-in-logs-with-dynatrace-an-advanced-use-case/) |
 | Security Investigations with DPL | [dynatrace.com/news](https://www.dynatrace.com/news/blog/speed-up-your-security-investigations-with-dpl-architect/) |
+
+---
+
+> **Disclaimer:** This guide is AI-assisted and intended for reference and learning purposes only. It may contain inaccuracies, incomplete information, or content that has drifted from current product behavior — always consult the [official Dynatrace documentation](https://docs.dynatrace.com) for authoritative guidance. This is not an official Dynatrace resource.
